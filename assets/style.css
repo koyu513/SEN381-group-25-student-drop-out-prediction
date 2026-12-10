@@ -1,0 +1,9 @@
+body{font-family:Segoe UI,Arial,sans-serif;background:#F4F6F8;margin:0;color:#1B2631}
+.page{max-width:1180px;margin:0 auto;padding:24px 16px}
+h1{margin:0;font-size:28px}.sub{color:#5D6D7E;margin:4px 0 18px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:14px}
+.card{background:#fff;border-radius:8px;padding:14px 16px}.lbl{font-size:13px;color:#5D6D7E}.val{font-size:28px;font-weight:700;color:#1F4E79}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:12px;margin-bottom:12px}
+.js-plotly-plot{background:#fff;border-radius:8px}.foot{color:#7F8C8D;font-size:12px;margin-top:14px}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
